@@ -2,8 +2,6 @@
 
 **AI engineer building agentic systems, RAG pipelines and full-stack AI products.**
 
-- 🛠️ Technical Project Manager at **truConsent**, on privacy-compliance products. I worked on **truFinder**, a PII discovery tool that uses a custom language model to scan enterprise databases and map where personal data lives.
-- 🤖 Previously Applied AI Engineer at **CoBuildX**. I built a multi-agent legal assistant that drafts and reviews complete legal documents using an agent loop over low-cost models.
 - 🎓 B.Tech, Electronics & Computer Engineering, VIT Chennai (2025)
 - 🔭 Currently building a local-first ecosystem of apps that all sync into one git-backed notes repo
 
