@@ -2,7 +2,6 @@
 
 **AI engineer building agentic systems, RAG pipelines and full-stack AI products.**
 
-- 🎓 B.Tech, Electronics & Computer Engineering, VIT Chennai (2025)
 - 🔭 Currently building a local-first ecosystem of apps that all sync into one git-backed notes repo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suriya1/)
